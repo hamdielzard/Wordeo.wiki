@@ -6,15 +6,18 @@
 	- Meeting times
 	- Project Brainstorming
 
-## Discussion
-### Meeting Times
+**Discussion**
+
+Meeting Times
 - Everyone available after 1:30 Friday for meetings with TA.
 	- In-person or online meetings both available.
 	- In-person meetings preferred.
-#### Outcomes
+Outcomes
+
 - Have regular meetings with TA on Friday 1:30 PM
 - Utilize time after class to discuss minor planning and updates
-### Project Brainstorming
+
+**Project Brainstorming**
 - Members wanted to create a fun and interactive project: game
 - Game ideas
 	- tic tac toe
@@ -31,7 +34,7 @@
 - Technology suggestions
 	- MERN
 	- -ERN with SQL
-#### Outcomes
+**Outcomes**
 - Decided project to be the word game
 - Decided to have the primary features as:
 	- Account system
@@ -39,7 +42,8 @@
 	- Leaderboard
 	- Custom game
 - Decided to do more research on the tech stack
-## Action Items
+
+**Action Items**
 - Research on available tech stack
 - Define game/feature details
 - Write up user stories, project summary
