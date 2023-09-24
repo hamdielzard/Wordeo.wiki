@@ -78,7 +78,7 @@ Fri Sep 22. 1:25 PM
 - Duration: 1h 30 m
 - Attendance: Everyone
 - Agenda:
-    - Discuss project details with TA
+    - Make final decision on project and split tasks
 
 **Discussion**
 - Select a new project based on new proposals
@@ -86,6 +86,7 @@ Fri Sep 22. 1:25 PM
 	- telegram replacement community
 - Wordeo upgraded - choose new core features
 - Split action items for the week
+- Next meeting on Monday 5 PM
 
 **Action Items**
 * Proposal document (All)
