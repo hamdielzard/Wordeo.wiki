@@ -71,3 +71,30 @@ Idea proposal
 
 **Action Items**
 - Come up with new ideas for the project including 5 main features 
+
+# 2023.9.24 Sun 5:00 PM
+Fri Sep 22. 1:25 PM
+
+- Duration: 1h 30 m
+- Attendance: Everyone
+- Agenda:
+    - Discuss project details with TA
+
+**Discussion**
+- Select a new project based on new proposals
+	- wordeo upgraded
+	- telegram replacement community
+- Wordeo upgraded - choose new core features
+- Split action items for the week
+
+**Action Items**
+* Proposal document (All)
+	* Project Vision/Summary
+	* User stories
+	* Technology
+* Prepare for presentation (Souvik, Hamdi)
+* Software/block diagram (Alyssa)
+* User stories as issues (Benedict)
+* Meeting notes (Dani)
+
+
