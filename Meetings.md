@@ -49,8 +49,7 @@ Outcomes
 - Write up user stories, project summary
 - Setup a Github repository
 
-# 2023.9.22 Sat 1:00 PM
-Fri Sep 22. 1:25 PM
+# 2023.9.22 Fri 1:25 PM
 
 Duration: 50 m
 Attendance: Everyone + TA
