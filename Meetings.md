@@ -51,13 +51,13 @@ Outcomes
 
 # 2023.9.22 Fri 1:25 PM
 
-Duration: 50 m
-Attendance: Everyone + TA
+- Duration: 50 m
+- Attendance: Everyone + TA
+- Agenda:
+    - Discuss project details with TA
 
-Agenda:
-- Discuss project details with TA
+**Discussion**
 
-Discussion
 Idea proposal
 - What different features could we have
 	- Different game modes
@@ -69,5 +69,5 @@ Idea proposal
 		- Select roles based on experience
 		- 2 back/2 front, Souvik prefers full
 
-Action Items
-* Come up with new ideas for the project including 5 main features 
+**Action Items**
+- Come up with new ideas for the project including 5 main features 
