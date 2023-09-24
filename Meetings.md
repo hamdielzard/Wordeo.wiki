@@ -48,3 +48,27 @@ Outcomes
 - Define game/feature details
 - Write up user stories, project summary
 - Setup a Github repository
+
+# 2023.9.22 Sat 1:00 PM
+Fri Sep 22. 1:25 PM
+
+Duration: 50 m
+Attendance: Everyone + TA
+
+Agenda:
+- Discuss project details with TA
+
+Discussion
+Idea proposal
+- What different features could we have
+	- Different game modes
+	- Wordeo is not too expandable
+		- come up with new project;
+		- or change game mechanics (make it more complex)
+- What tech stack would we use
+	- Shared everyone's work experience
+		- Select roles based on experience
+		- 2 back/2 front, Souvik prefers full
+
+Action Items
+* Come up with new ideas for the project including 5 main features 
