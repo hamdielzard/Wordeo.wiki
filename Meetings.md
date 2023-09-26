@@ -98,4 +98,21 @@ Fri Sep 22. 1:25 PM
 * User stories as issues (Benedict)
 * Meeting notes (Dani)
 
+# 2023.9.25 Mon 5:00 PM
 
+- Duration: 50 m
+- Attendance: Everyone
+- Agenda:
+	- Prepare presentation slides
+
+**Discussion**
+- Worked on presentation slides and notes
+- Distributed slides to each members
+
+**Action Items**
+Practice Presentation
+- Start up: Dani 1-3
+- Features & Feat1: Alyssa 4-5
+- Feat 2, 3: Souvik 6-7
+- Feat 4, 5: Benedict 8-10
+- Sneak peek: Hamdi 11-
