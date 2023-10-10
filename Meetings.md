@@ -116,3 +116,78 @@ Practice Presentation
 - Feat 2, 3: Souvik 6-7
 - Feat 4, 5: Benedict 8-10
 - Sneak peek: Hamdi 11-
+
+# 2023.10.04 Wed 
+
+- Duration: - m (async meeting)
+- Attendance: Everyone
+- Agenda:
+	- Distribute workload for sprint 2
+
+**Discussion**
+- Come up with actual dev tasks for the two core features due on sprint 2
+- Choose work role for each member
+
+**Outcome**
+Possible dev tasks
+1. **account management dev tasks**
+_database layer_
+- create schema for account (name, password, description, empty list of achievements, best score, games played, whatever other stats)
+- if we are doing achievments rn then a shema for achievement with title and description
+
+_logic layer_
+- add user to database (create account)
+- delete user from database (delete account)
+- update user in database (edit account)
+- check if credentials exist in database (user is trying to login)
+
+_visual layer_
+- page for login/create account
+- account page (displays name, description, etc. button to log out or edit)
+
+2. **core game dev tasks** i think some tasks might already be up for this so this is less specific 
+_database layer_
+- schema for word-hint pair
+
+_logic layer_
+- give word/hints to clients
+- game logic (client side)
+
+_visual layer_
+- visual feedback for game logic
+
+3. **Backend/Ops Tasks**
+- CI
+	- Setup CI to build
+	- Setup CI to run all tests
+- Backend API
+	- Setup backend server ✔️
+	- Create User endpoints
+		- create user
+		- delete user
+		- update user
+		- authenticate user
+		- get user scores
+	- Create Game endpoints
+		- get word
+		- get list of words
+	- Database
+		- Create mongo db schema ✔️
+		- Create models (assuming we use an ODM)
+			- user
+			- word
+			- score
+		- Add word-definition pairs
+
+Roles for each member:
+- Backend
+	- Dani
+	- Souvik
+- Frontend
+	- Hamdi
+	- Alyssa
+	- Benedict
+- PM
+	- Hamdi
+- Ops
+	- Dani
