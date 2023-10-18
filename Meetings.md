@@ -191,3 +191,22 @@ Roles for each member:
 	- Hamdi
 - Ops
 	- Dani
+
+# 2023.10.18 Wed 
+
+- Duration: 1 h
+- Attendance: Everyone
+- Agenda:
+	- Check-in progress and discuss remaining work
+
+**Discussion**
+- Talked about the current progress on the project
+- Checked backend & frontend components
+- Reviewed test plan document
+
+**Action Items**
+- Complete account endpoints & tests - Souvik
+- Cookies & make actual calls to backend server for accounts - Alyssa
+- Implement timer & score calculation for core game - Hamdi
+- Make actual calls to the backend server for accounts - Benedict
+- Add unit missing unit & integration tests for existing features - Dani
