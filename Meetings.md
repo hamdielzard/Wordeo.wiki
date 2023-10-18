@@ -192,7 +192,7 @@ Roles for each member:
 - Ops
 	- Dani
 
-# 2023.10.18 Wed 
+# 2023.10.18 Wed 4:00 PM
 
 - Duration: 1 h
 - Attendance: Everyone
