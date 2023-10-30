@@ -210,3 +210,20 @@ Roles for each member:
 - Implement timer & score calculation for core game - Hamdi
 - Make actual calls to the backend server for accounts - Benedict
 - Add unit missing unit & integration tests for existing features - Dani
+
+# 2023.10.30 Mon 6:00 PM
+
+- Duration: 10 m
+- Attendance: Alyssa, Benedict, Dani
+- Agenda:
+	- Distribute technical seminar presentation
+
+**Discussion**
+- Distributed slides to present on for the technical seminar
+
+**Action Items**
+- Intro & Design (1-3) - Benedict
+- Design Issues & Solution (4-5) - Hamdi or Souvik
+- Demo of solution (6-8) - Hamdi or Souvik
+- Fetching Data with Rendering (9) - Alyssa
+- Testing stateful components & Summary (10) - Dani
