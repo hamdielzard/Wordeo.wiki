@@ -211,6 +211,23 @@ Roles for each member:
 - Make actual calls to the backend server for accounts - Benedict
 - Add unit missing unit & integration tests for existing features - Dani
 
+# 2023.10.26 TR 2 PM
+
+- Duration: - m (async meeting)
+- Attendance: All
+- Agenda:
+	- Distribute the Sprint 3 Work Items
+
+**Discussion**
+- Rearranged and distributed work todo for Sprint 3
+
+**Action Items**
+- Store and Power-up Frontend - Benedict
+- Multiplayer Front & Backend - Hamdi
+- Achievements and Store Backend - Souvik
+- Leaderboard and Achievements Frontend - Alyssa
+- Integration, testing and CD - Dani
+
 # 2023.10.30 Mon 6:00 PM
 
 - Duration: 10 m
